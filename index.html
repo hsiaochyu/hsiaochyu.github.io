@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>hsiaochyu.github.io</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    min-height: 100vh;
+    padding: 60px 20px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  h1 {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 500;
+    color: #00388c;
+    margin-bottom: 44px;
+    letter-spacing: .5px;
+  }
+  .group { margin-bottom: 26px; }
+  .group-title {
+    font-size: 12px;
+    color: #9aa5b1;
+    margin-bottom: 10px;
+    padding-left: 2px;
+  }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 12px;
+    background: #fff;
+    border: 1px solid #e3eaf1;
+    border-radius: 8px;
+    color: #2b3a48;
+    font-size: 13px;
+    transition: border-color .15s, transform .15s;
+  }
+  .card:hover {
+    border-color: #0074bc;
+    color: #0074bc;
+    transform: translateY(-1px);
+    text-decoration: none;
+  }
+  .ico {
+    width: 30px; height: 30px; border-radius: 7px; flex: none;
+    display: flex; align-items: center; justify-content: center;
+    background: #eaf4fc; color: #0074bc;
+    font-size: 12px; font-weight: 500;
+  }
+  .card:hover .ico { background: #0074bc; color: #fff; }
+  @media (max-width: 640px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>hsiaochyu.github.io</h1>
+
+  <div class="group">
+    <div class="group-title">博客</div>
+    <div class="grid">
+      <a class="card" href="#"><span class="ico">主</span>博客主页</a>
+      <a class="card" href="#"><span class="ico">技</span>技术笔记</a>
+      <a class="card" href="#"><span class="ico">生</span>生活随笔</a>
+      <a class="card" href="#"><span class="ico">我</span>关于我</a>
+    </div>
+  </div>
+
+  <div class="group">
+    <div class="group-title">作品</div>
+    <div class="grid">
+      <a class="card" href="#"><span class="ico">A</span>作品A</a>
+      <a class="card" href="#"><span class="ico">B</span>作品B</a>
+      <a class="card" href="#"><span class="ico">C</span>作品C</a>
+      <a class="card" href="#"><span class="ico">D</span>作品D</a>
+    </div>
+  </div>
+
+  <div class="group">
+    <div class="group-title">工具箱</div>
+    <div class="grid">
+      <a class="card" href="#"><span class="ico">E</span>工具E</a>
+      <a class="card" href="#"><span class="ico">F</span>工具F</a>
+      <a class="card" href="#"><span class="ico">G</span>工具G</a>
+      <a class="card" href="#"><span class="ico">H</span>工具H</a>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
