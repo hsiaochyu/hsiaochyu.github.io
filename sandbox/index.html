@@ -27,41 +27,82 @@
     color: #a2a2a2;
     margin: 10px 0 44px;
   }
-  .empty {
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 12px;
     background: #fff;
+    border: 1px solid #e3eaf1;
+    border-radius: 2px;
+    color: #3d3d3d;
+    text-decoration: none;
+  }
+  .card:hover { border-color: #0074bc; }
+  .ico {
+    width: 30px; height: 30px; border-radius: 2px; flex: none;
+    display: flex; align-items: center; justify-content: center;
+    background: #eaf4fc; color: #0074bc;
+    font-size: 12px; font-weight: 500;
+  }
+  .name { display: block; font-size: 13px; }
+  .desc { display: block; font-size: 11px; color: #a2a2a2; margin-top: 1px; }
+  .empty {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 12px;
     border: 1px dashed #d8e0e8;
     border-radius: 2px;
-    padding: 48px 20px;
+    color: #b0bac4;
+    font-size: 12px;
+  }
+  .hint {
+    margin-top: 44px;
     text-align: center;
+    font-size: 12px;
+    color: #b0bac4;
   }
-  .empty .mark {
-    display: inline-block;
-    width: 44px;
-    height: 44px;
-    line-height: 44px;
-    border-radius: 50%;
-    background: #eaf4fc;
-    color: #0074bc;
-    font-size: 18px;
-    margin-bottom: 14px;
+  .hint code {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 11px;
+    color: #7d8a97;
+    background: #fff;
+    border: 1px solid #e3eaf1;
+    padding: 1px 5px;
+    border-radius: 2px;
   }
-  .empty p { color: #6f7b87; font-size: 14px; }
-  .empty .hint { color: #a2a2a2; font-size: 12px; margin-top: 6px; }
-  .back { text-align: center; margin-top: 44px; font-size: 12px; }
+  .back { text-align: center; margin-top: 20px; font-size: 12px; }
   .back a { color: #a2a2a2; text-decoration: none; }
   .back a:hover { color: #0074bc; }
+  @media (max-width: 640px) {
+    .grid { grid-template-columns: 1fr; }
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>sandbox</h1>
-  <p class="sub">试验场 — 还没成型的想法先丢这里</p>
+  <p class="sub">HTML 试验场 — 各种测试用的小网页，先丢在这里</p>
 
-  <div class="empty">
-    <span class="mark">~</span>
-    <p>这里还是空的</p>
-    <p class="hint">以后有小实验，会出现在这里</p>
+  <div class="grid">
+    <a class="card" href="./miracle/">
+      <span class="ico">奇</span>
+      <span>
+        <span class="name">miracle commit</span>
+        <span class="desc">a miracle update · README 的第一句话</span>
+      </span>
+    </a>
+    <div class="empty">
+      <span class="ico">+</span>
+      <span>空位 — 下一个测试放这里</span>
+    </div>
   </div>
+
+  <p class="hint">
+    想加一个测试：在 <code>sandbox/</code> 下新建文件夹，放一个 <code>index.html</code>，再给上面加张卡片
+  </p>
 
   <p class="back"><a href="../">&larr; 返回主页</a></p>
 </div>
